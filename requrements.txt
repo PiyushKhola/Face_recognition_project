@@ -1,0 +1,8 @@
+# Core dependencies for face recognition project
+opencv-python==4.10.0.84
+face_recognition==1.3.0
+numpy==1.26.4
+
+# Optional (helps avoid build issues)
+cmake>=3.25
+dlib==19.24.6
